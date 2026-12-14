@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "repository": "Bowc92/Adapt2us-svr",
+  "productId": "svr",
+  "scope": "historical-routing-only; preserve existing source and architecture",
+  "primaryRecords": [
+    {
+      "id": "P013",
+      "name": "ADAPT2US SVR",
+      "aliasesVerbatim": "FreeGate NVR, Free Gates, ADAPT2US Surveillance/Security, NVR/DVR",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P014",
+      "name": "FreeGate-os",
+      "aliasesVerbatim": "FreeGate, Free Gates, FreeGate OS",
+      "role": "primary-owner",
+      "resolution": "routed"
+    }
+  ],
+  "relatedRecords": [],
+  "aliasGroups": [
+    {
+      "aliases": [
+        "FreeGate",
+        "Free Gates",
+        "FreeGate-os",
+        "FreeGate OS",
+        "FreeGate NVR",
+        "ADAPT2US Surveillance",
+        "ADAPT2US Security"
+      ],
+      "role": "current-destination-or-custody",
+      "note": "legacy repository Bowc92/FreeGate-os preserved; FreeGate memory concept is separately unresolved P025"
+    }
+  ],
+  "architecture": {
+    "path": "docs/history/CONSOLIDATED_ARCHITECTURE.md",
+    "baselineBlobSha": "7488a75593097ef850fdf584ff0779b525df267b"
+  },
+  "rule": "Historical names are discovery keys, not separate products or proof of migrated code. Keep original branches, source, licenses and existing behavior. Do not change runtime or publish private archives based on this index."
+}
